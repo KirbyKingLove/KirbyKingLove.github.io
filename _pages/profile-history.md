@@ -4,7 +4,7 @@ title: Education & Interests
 author_profile: true
 ---
 ## About Me
-I entered Peking University’s College of Chemistry and Molecular Engineering in 2023. In 2024, I joined the School of Electronics Engineering and Computer Science to study Electronics and Information Science and began a dual degree in Economics at the National School of Development.
+I entered Peking University’s College of Chemistry and Molecular Engineering in 2023. In 2024, I transferred to the School of Electronics Engineering and Computer Science to study Electronics and Information Science and began a dual degree in Economics at the National School of Development.
 
 I study signal processing for magnetoencephalography (MEG). My research uses MNE-Python to suppress noise while preserving weak neural signals at extremely low signal-to-noise ratios.
 
@@ -23,7 +23,7 @@ Here is my education situation:
             </div>
             <div class="additional-info">
                 <p>• Major: Electronics and Information Science</p>
-                <p>• Dual Degree: National School of Development </p>
+                <p>• Dual Degree: Economics, National School of Development </p>
             </div>
         </div>
     </div>
@@ -161,5 +161,6 @@ For note corrections or collaborations, do feel free to contact me at **23000118
 ## Contact me
 
 [Email](mailto:2300011892@stu.pku.edu.cn) / [Github](https://github.com/KirbyKingLove) / [Wechat](../images/Wechat.png) 
+
 
 

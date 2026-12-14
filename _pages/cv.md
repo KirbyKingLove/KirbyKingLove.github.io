@@ -54,8 +54,8 @@ redirect_from:
 Education
 ======
 * Undergraduate: Beijing, Peking University, 2023
-  * Major: Electronics and Information Science, School of Electronics Engineering and Computer Science
-  * Double Degree: Economics, National School of Development
+  * Transferred from the College of Chemistry and Molecular Engineering to the School of Electronics Engineering and Computer Science in 2024 to major in Electronics and Information Science
+  * Dual degree in Economics, National School of Development (since 2024)
 
 Awards
 ======
@@ -71,3 +71,4 @@ Awards
 Research Interests
 ======
 * Signal processing — Denoising magnetoencephalography (MEG) recordings at extremely low signal-to-noise ratios using MNE-Python.
+
