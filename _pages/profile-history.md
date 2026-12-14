@@ -146,8 +146,7 @@ This website serves as a dynamic platform to:
  - Document my evolving research interests in tech-driven fields.
 
  - Showcase future projects and collaborations.
-<img src="/images/KKKKK.png" alt="Kirby Loves U!" width="500">
-<img src="/images/teto.png" alt="Teto Loves U!" width="500">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px"><img src="/images/mu-spring.jpg" alt="阳光下的缪尔赛思" style="width:100%;border-radius:12px"><img src="/images/mu-amber.jpg" alt="金色礼帽下的缪尔赛思" style="width:100%;border-radius:12px"></div>
 
 ## Contact & Feedback 
 For note corrections or collaborations, do feel free to contact me at **2300011892@stu.pku.edu.cn**. The site will be regularly updated—stay tuned!

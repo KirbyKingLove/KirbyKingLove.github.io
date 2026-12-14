@@ -107,21 +107,21 @@ author_profile: true
 
 ## 笔记列表
 
-1. [货币银行学](#note1) 国家发展研究院 *李明浩*
-2. [电子线路分析与设计](#note2) 信息科学技术学院 *胡薇薇，陈江*
-3. [高等数学II](#note3) 数学科学学院 *黄得*
-4. [普通生物学B](#note4) 生命科学学院 *佟向军*
-5. [数学物理方法](#note5) 信息科学技术学院 *彭超*
-6. [数字电路与系统设计](#note6) 信息科学技术学院 *罗武*
-7. [中级微观经济学](#note7) 国家发展研究院 *王敏*
-8. [电磁学](#note8) 元培学院 *韩铭*
-9. [高等数学I](#note9) 数学科学学院 *黄得*
-10. [高等数学（合订本）](#note10) 数学科学学院 *黄得*
-11. [概率统计与随机过程](#note11)
-12. [计量经济学](#note12)
-13. [量子力学 A](#note13)
-14. [电动力学 B](#note14)
-15. [信号与系统](#note15)
+1. [货币银行学](#note1)　授课老师　李明浩
+2. [电子线路分析与设计](#note2)　授课老师　胡薇薇、陈江
+3. [高等数学II](#note3)　授课老师　黄得
+4. [普通生物学B](#note4)　授课老师　佟向军
+5. [数学物理方法](#note5)　授课老师　彭超
+6. [数字电路与系统设计](#note6)　授课老师　罗武
+7. [中级微观经济学](#note7)　授课老师　王敏
+8. [电磁学](#note8)　授课老师　韩铭
+9. [高等数学I](#note9)　授课老师　黄得
+10. [高等数学（合订本）](#note10)　授课老师　黄得
+11. [概率论与随机过程（与概率统计B）](#note11)　授课老师　杨川川、马黎黎（+朱晓宝）
+12. [计量经济学](#note12)　授课老师　张俊妮
+13. [量子力学（A）](#note13)　授课老师　郭弘
+14. [电动力学 B](#note14)　授课老师　李明之
+15. [信号与系统](#note15)　授课老师　张泓亮、尚勇
 
 ## 下载链接
 
@@ -498,7 +498,7 @@ author_profile: true
 </div>
 
 <div id="note11" class="note-section"></div>
-<a href="/files/概率统计.pdf" download class="download-link">11.概率统计与随机过程.pdf</a>
+<a href="/files/概率统计.pdf" download class="download-link">11.概率论与随机过程（与概率统计B）.pdf</a>
 <div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>概率论、统计推断、马尔可夫过程与排队问题。80 页。</p></div></div>
 <div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
       <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
@@ -510,7 +510,7 @@ author_profile: true
       <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
 
 <div id="note13" class="note-section"></div>
-<a href="/files/量子力学.pdf" download class="download-link">13.量子力学 A.pdf</a>
+<a href="/files/量子力学.pdf" download class="download-link">13.量子力学（A）.pdf</a>
 <div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>量子态演化、角动量、散射理论与微扰论。99 页。</p></div></div>
 <div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
       <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
