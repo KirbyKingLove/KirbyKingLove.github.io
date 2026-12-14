@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+:root{--paper:#f8faf6;--text:#193d38;--green:#247666;--line:#cedeD6;--glow:#dff1df}
+.dark{--paper:#102723;--text:#edf7f1;--green:#92dcca;--line:#36504a;--glow:#1d4038;color-scheme:dark}
+body{margin:auto;width:min(1080px,90%);color:var(--text);background:radial-gradient(ellipse at 85% 15%,var(--glow),transparent 44%),var(--paper);font:16px/1.9 system-ui,"Microsoft YaHei",sans-serif;min-height:100vh}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+a:hover,small,span,.update p a{color:var(--green)}
+header,nav,.brand,.actions,#thumbs,article,.featured a{display:flex;align-items:center;gap:24px}
+header,.featured a{justify-content:space-between}
+header,article,.featured a{border-bottom:1px solid var(--line);padding:18px 0}
+.brand{letter-spacing:2px;font-weight:700;gap:12px}
+.brand img{width:46px;border-radius:50%}
+button{background:none;border:0;padding:0;font-size:22px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:7%;align-items:center;padding:64px 0;border-bottom:1px solid var(--line)}
+small{font:600 12px/2 monospace;letter-spacing:2px}
+h1,h2{font:normal clamp(38px,6vw,80px)/1.1 Georgia,serif;letter-spacing:-.04em;margin:18px 0 24px}
+h2{font-size:34px;font-weight:bold}
+.actions{margin-top:32px;font-size:14px}
+.primary{padding:11px 21px;background:var(--text);color:var(--paper);border-radius:25px}
+.primary:hover{opacity:.8;color:var(--paper)}
+.gallery{position:relative}
+#portrait{width:100%;aspect-ratio:1;display:block;border-radius:50% 50% 12px 12px}
+#thumbs{justify-content:center;gap:14px;margin-top:-28px;position:relative}
+#thumbs img{width:58px;display:block;border-radius:50%;border:4px solid var(--paper)}
+[aria-pressed=true] img{outline:2px solid var(--green)}
+.update{padding:40px 0}
+.featured{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+span,footer,output{font-size:13px}
+footer{padding:32px 0;color:var(--green)}
+article[hidden]{display:none}
+article a:first-of-type{flex:1;font-weight:600}
+input{background:transparent;color:inherit;font:inherit;padding:9px 15px;border:1px solid var(--line);border-radius:9px;width:70%;margin:16px 12px 16px 0}
+@media(max-width:760px){header{flex-wrap:wrap;gap:8px}nav{width:100%;justify-content:space-between;font-size:14px;gap:8px}.hero,.featured{grid-template-columns:1fr;gap:28px}.hero{padding:32px 0}.gallery{max-width:360px;margin:auto}.featured{gap:0}article{gap:10px;font-size:14px}.actions{gap:14px}h1{font-size:12vw}.brand img{width:36px}}

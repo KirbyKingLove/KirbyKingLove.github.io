@@ -1,7 +1,7 @@
 ---
 layout: archive
-title: "Notes"
-permalink: /Notes/
+title: "笔记历史记录"
+permalink: /notes-history/
 author_profile: true
 ---
 

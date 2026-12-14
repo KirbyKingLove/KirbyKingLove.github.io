@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "KirbyKingLove's site"
+title                    : "MUELSYSE"
 title_separator          : "-"
-name                     : &name "Yang Longcan"
-description              : &description "Yang Longcan | EE & Econ student at PKU. Notes and musings."
+name                     : &name "MUELSYSE"
+description              : &description "MUELSYSE | EE & Econ student at PKU. Notes and musings."
 url                      : https://kirbykinglove.github.io/ # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  :  # the subpath of your site, e.g. "/blog"
 repository               : "KirbyKingLove/KirbyKingLove.github.io"
@@ -60,10 +60,10 @@ Bilibili:
   username               : 404NOT_FOUND0518
   app_id                 : 402430237      
 wechat:
-  username               :KirbyKing
-  app_id                 :LCoscillator111
+  username               : KirbyKing
+  app_id                 : LCoscillator111
 email:
-  app_id                 :2300011892@stu.pku.edu.cn
+  app_id                 : 2300011892@stu.pku.edu.cn
 og_image                 :  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
@@ -82,8 +82,8 @@ analytics:
 
 # Site Author
 author:
-  name             : "YangLongcan"
-  avatar           : "Kirby.png"
+  name             : "MUELSYSE"
+  avatar           : "mu-avatar.jpg"
   bio              : "Peking University"
   location         : "China Beijing"
   employer         :
@@ -98,7 +98,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : https://github.com/KirbyKingLove/KirbyKingLove.github.io/
+  github           : KirbyKingLove
   google_plus      :
   keybase          :
   instagram        :
@@ -371,3 +371,4 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
