@@ -103,25 +103,28 @@ author_profile: true
 </style>
 
 
-## 用前须知 ##
-**在您下载笔记之前，请先看Attention一栏。**因为笔记较多，所以直接翻找有些困难（*其实是我懒得敲分页代码了*）。我在笔记列表中插入了超链接，读者可直接选择跳转。
+下载前请阅读[使用须知](/Attention/)。点击课程名可跳转到下载链接，展开「更新日志」查看历次修订。
 
+## 笔记列表
 
-## 笔记列表 ##
-1. <span class="note-title" onclick="document.getElementById('note1').scrollIntoView({behavior: 'smooth'})">货币银行学</span> 国家发展研究院 *李明浩*
-2. <span class="note-title" onclick="document.getElementById('note2').scrollIntoView({behavior: 'smooth'})">电子线路分析与设计</span> 信息科学技术学院 *胡薇薇，陈江*
-3. <span class="note-title" onclick="document.getElementById('note3').scrollIntoView({behavior: 'smooth'})">高等数学II</span> 数学科学学院 *黄得*
-4. <span class="note-title" onclick="document.getElementById('note4').scrollIntoView({behavior: 'smooth'})">普通生物学B</span> 生命科学学院 *佟向军*
-5. <span class="note-title" onclick="document.getElementById('note5').scrollIntoView({behavior: 'smooth'})">数学物理方法</span> 信息科学技术学院 *彭超*
-6. <span class="note-title" onclick="document.getElementById('note6').scrollIntoView({behavior: 'smooth'})">数字电路与系统设计</span> 信息科学技术学院 *罗武*
-7. <span class="note-title" onclick="document.getElementById('note7').scrollIntoView({behavior: 'smooth'})">中级微观经济学</span> 国家发展研究院 *王敏*
-8. <span class="note-title" onclick="document.getElementById('note8').scrollIntoView({behavior: 'smooth'})">电磁学</span> 元培学院 *韩铭*
-9. <span class="note-title" onclick="document.getElementById('note8').scrollIntoView({behavior: 'smooth'})">高等数学I</span> 数学科学学院 *黄得*
-10. <span class="note-title" onclick="document.getElementById('note8').scrollIntoView({behavior: 'smooth'})">高等数学（合订本）</span> 数学科学学院 *黄得*
+1. [货币银行学](#note1) 国家发展研究院 *李明浩*
+2. [电子线路分析与设计](#note2) 信息科学技术学院 *胡薇薇，陈江*
+3. [高等数学II](#note3) 数学科学学院 *黄得*
+4. [普通生物学B](#note4) 生命科学学院 *佟向军*
+5. [数学物理方法](#note5) 信息科学技术学院 *彭超*
+6. [数字电路与系统设计](#note6) 信息科学技术学院 *罗武*
+7. [中级微观经济学](#note7) 国家发展研究院 *王敏*
+8. [电磁学](#note8) 元培学院 *韩铭*
+9. [高等数学I](#note9) 数学科学学院 *黄得*
+10. [高等数学（合订本）](#note10) 数学科学学院 *黄得*
+11. [概率统计与随机过程](#note11)
+12. [计量经济学](#note12)
+13. [量子力学 A](#note13)
+14. [电动力学 B](#note14)
+15. [信号与系统](#note15)
 
-## 下载链接 ##
+## 下载链接
 
-<!-- 货币银行学 -->
 <div id="note1" class="note-section"></div>
 <a href="/files/货币银行学.pdf" download class="download-link">
 1.货币银行学.pdf</a>
@@ -142,6 +145,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">01</div>
         <div class="timeline-content">
@@ -156,6 +160,7 @@ author_profile: true
 <!-- 如果要增加词条，复制132-139行>
 
 <!-- 电子线路分析与设计 -->
+
 <div id="note2" class="note-section"></div>
 <a href="/files/电子线路分析与设计__模拟电路部分.pdf" download class="download-link">
 2.电子线路分析与设计_模拟电路部分.pdf</a>
@@ -195,6 +200,7 @@ author_profile: true
 </div>
 
 <!-- 高等数学II -->
+
 <div id="note3" class="note-section"></div>
 <a href="/files/高等数学_II_.pdf" download class="download-link">
 3.高等数学II[高数A、B均可用].pdf</a>
@@ -215,6 +221,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">01</div>
         <div class="timeline-content">
@@ -228,6 +235,7 @@ author_profile: true
 </div>
 
 <!-- 普通生物学B -->
+
 <div id="note4" class="note-section"></div>
 <a href="/files/普通生物学_B.pdf" download class="download-link">
 4.普通生物学(B).pdf</a>
@@ -248,6 +256,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">01</div>
         <div class="timeline-content">
@@ -261,6 +270,7 @@ author_profile: true
 </div>
 
 <!-- 数学物理方法 -->
+
 <div id="note5" class="note-section"></div>
 <a href="/files/数学物理方法.pdf" download class="download-link">
 5.数学物理方法.pdf</a>
@@ -294,6 +304,7 @@ author_profile: true
 </div>
 
 <!-- 数字电路与系统设计 -->
+
 <div id="note6" class="note-section"></div>
 <a href="/files/数字电路与系统设计.pdf" download class="download-link">
 6.数字电路与系统设计.pdf</a>
@@ -314,6 +325,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">03</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">02</div>
         <div class="timeline-content">
@@ -335,6 +347,7 @@ author_profile: true
 </div>
 
 <!-- 中级微观经济学 -->
+
 <div id="note7" class="note-section"></div>
 <a href="/files/中级微观经济学.pdf" download class="download-link">
 7.中级微观经济学.pdf</a>
@@ -356,6 +369,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">01</div>
         <div class="timeline-content">
@@ -369,6 +383,7 @@ author_profile: true
 </div>
 
 <!-- 电磁学 -->
+
 <div id="note8" class="note-section"></div>
 <a href="/files/电磁学.pdf" download class="download-link">
 8.电磁学.pdf</a>
@@ -390,6 +405,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">03</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
     <div class="timeline-entry">
         <div class="timeline-date">02</div>
         <div class="timeline-content">
@@ -411,6 +427,7 @@ author_profile: true
 </div>
 
 <!-- 高等数学I -->
+
 <div id="note9" class="note-section"></div>
 <a href="/files/高等数学_I_.pdf" download class="download-link">
 9.高等数学I.pdf</a>
@@ -431,6 +448,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">01</div>
         <div class="timeline-content">
@@ -445,6 +463,7 @@ author_profile: true
 
 
 <!-- 高等数学合订 -->
+
 <div id="note10" class="note-section"></div>
 <a href="/files/高等数学_合订.pdf" download class="download-link">
 10.高等数学(合订本).pdf</a>
@@ -465,6 +484,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">01</div>
         <div class="timeline-content">
@@ -476,3 +496,33 @@ author_profile: true
     </div>
   </div>
 </div>
+
+<div id="note11" class="note-section"></div>
+<a href="/files/概率统计.pdf" download class="download-link">11.概率统计与随机过程.pdf</a>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>概率论、统计推断、马尔可夫过程与排队问题。80 页。</p></div></div>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
+
+<div id="note12" class="note-section"></div>
+<a href="/files/计量经济学.pdf" download class="download-link">12.计量经济学.pdf</a>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>从一元回归到多元与非线性回归，含面板数据和工具变量。44 页。</p></div></div>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
+
+<div id="note13" class="note-section"></div>
+<a href="/files/量子力学.pdf" download class="download-link">13.量子力学 A.pdf</a>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>量子态演化、角动量、散射理论与微扰论。99 页。</p></div></div>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
+
+<div id="note14" class="note-section"></div>
+<a href="/files/电动力学_B.pdf" download class="download-link">14.电动力学 B.pdf</a>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>含场论与张量计算、作业与考试题解、相对论力学。63 页。</p></div></div>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
+
+<div id="note15" class="note-section"></div>
+<a href="/files/信号与系统.pdf" download class="download-link">15.信号与系统.pdf</a>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>信号与相关性、连续时间系统分析及傅里叶分析。21 页。</p></div></div>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
