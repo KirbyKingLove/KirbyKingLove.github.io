@@ -4,9 +4,11 @@ title: Education & Interests
 author_profile: true
 ---
 ## About Me
-I am a student of the Class of 2024 at Peking University([PKU](https://www.pku.edu.cn/)), pursuing a Bachelor’s degree in Electronics and Information Science at **the School of Electronics Engineering and Computer Science**([EECS](https://eecs.pku.edu.cn/)), with a dual degree in Economics from the **National School of Development** ([NSD](http://nsd.pku.edu.cn/)). **My academic focus spans communication technologies and digital system design**.
+I entered Peking University’s College of Chemistry and Molecular Engineering in 2023. In 2024, I joined the School of Electronics Engineering and Computer Science to study Electronics and Information Science and began a dual degree in Economics at the National School of Development.
 
-Beyond academics, I’m an avid Steam gamer!So feel free to join me in *Stardew Valley* for some cooperative farming!Also,I'm a crazy Kirby-lover and TETO fans!
+I study signal processing for magnetoencephalography (MEG). My research uses MNE-Python to suppress noise while preserving weak neural signals at extremely low signal-to-noise ratios.
+
+I’m a fan of Arknights, Muelsyse and Kenshi Yonezu. Beyond academics, I’m an avid Steam gamer!So feel free to join me in *Stardew Valley* for some cooperative farming!Also,I'm a crazy Kirby-lover and TETO fans!
 
 Here is my education situation:
 <div class="education-timeline">
@@ -139,7 +141,7 @@ Here is my education situation:
 ## About This Site 
 This website serves as a dynamic platform to:
 
- - Share personal updates and curated study notes (currently also hosted on [PKUhub](https://pkuhub.cn/)).
+ - Share personal updates and curated study notes (currently also hosted on [plib](https://e.pkuhub.cn/)).
 
  - Document my evolving research interests in tech-driven fields.
 

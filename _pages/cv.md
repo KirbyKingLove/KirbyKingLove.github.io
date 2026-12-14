@@ -70,5 +70,4 @@ Awards
 
 Research Interests
 ======
-* Digital System Design
-* Signal Processing
+* Signal processing — Denoising magnetoencephalography (MEG) recordings at extremely low signal-to-noise ratios using MNE-Python.

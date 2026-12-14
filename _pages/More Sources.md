@@ -27,7 +27,7 @@ author_profile: true
 如果你是一名刚入学的小萌新，那你一定要看这位学长的[传奇讲义](https://darkoxie.github.io/)。
 
 ##  笔记大全 ##
-如果你想了解到全校的资料，笔记，可以关注[PKUHUB](https://pkuhub.cn/)
+如果你想了解到全校的资料，笔记，可以关注[plib](https://e.pkuhub.cn/)
 
 ## 北京大学正版软件 ##
 想免费下载北京大学的正版软件(matlab,office,pdf reader...)，请[点击此处](https://its.pku.edu.cn)

@@ -30,9 +30,9 @@ author_profile: true
 </style>
 
 <div class="notice-box">
-  <p>我的笔记在PKUHUB上进行了发布，可自由查看。<strong>笔记使用工具为PKULaTeX</strong>。</p>
-  <p>笔记作者名称：404-NOT-FOUND（PKUHUB账号同名）</p>
-  <a href="https://pkuhub.cn/" class="download-btn">访问PKUHUB平台</a>
+  <p>我的笔记在 plib 上进行了发布，可自由查看。<strong>笔记使用工具为PKULaTeX</strong>。</p>
+  <p>笔记作者名称：404-NOT-FOUND（plib 账号同名）</p>
+  <a href="https://e.pkuhub.cn/" class="download-btn">访问 plib</a>
 
   <h2>警告</h2>
   <p><strong>笔记允许私人转载，但禁止通过笔记进行牟利！</strong>转载文档时请转载本网站链接以进行传播，擅自对本文件进行牟利行为是不被允许的。</p>
