@@ -369,6 +369,7 @@ author_profile: true
   </div>
   <div class="accordion-content">
     <div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">03</div><div class="timeline-content"><div class="timeline-title">图片排版修订</div><div class="timeline-desc">2026-12-15</div><div class="timeline-desc">调整图片分页与位置，修复图文错位。</div></div></div>
       <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div>
       <div class="timeline-entry">
         <div class="timeline-date">01</div>
