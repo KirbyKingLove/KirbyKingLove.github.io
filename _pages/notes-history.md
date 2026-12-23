@@ -524,6 +524,7 @@ author_profile: true
 
 <div id="note15" class="note-section"></div>
 <a href="/files/信号与系统.pdf" download class="download-link">15.信号与系统.pdf</a>
-<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>信号与相关性、连续时间系统分析及傅里叶分析。21 页。</p></div></div>
+<div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>笔记信息</span><span>▾</span></div><div class="accordion-content"><p>全书 5 章，41 页。涵盖常见信号与相关性、连续时间系统分析、傅里叶变换和拉普拉斯变换、离散时间系统时域分析、Z 变换与 Z 域分析。</p></div></div>
 <div class="accordion"><div class="accordion-header" onclick="this.parentElement.classList.toggle('active')"><span>更新日志</span><span>▾</span></div><div class="accordion-content"><div class="timeline">
+      <div class="timeline-entry"><div class="timeline-date">02</div><div class="timeline-content"><div class="timeline-title">补全课程笔记</div><div class="timeline-desc">2026-12-23</div><div class="timeline-desc">补全第 3 章，新增离散时间系统时域分析和 Z 变换两章。修正图 3.3 的配图，调整图号和分页。</div></div></div>
       <div class="timeline-entry"><div class="timeline-date">01</div><div class="timeline-content"><div class="timeline-title">修订版</div><div class="timeline-desc">2026-12-14</div><div class="timeline-desc">GPT6.3Astra进行内容修订和版式修改</div></div></div></div></div></div>
